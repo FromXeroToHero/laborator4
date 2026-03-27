@@ -1,0 +1,19 @@
+body {
+    background-color: #0d0d1a;
+    color: #00ffcc;
+    font-family: 'Courier New', Courier, monospace;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+.neon-container {
+    text-align: center;
+    border: 2px solid #ff00ff;
+    padding: 20px;
+    box-shadow: 0 0 15px #ff00ff;
+}
+h1 {
+    text-shadow: 0 0 10px #00ffcc;
+}
